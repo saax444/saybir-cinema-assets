@@ -373,3 +373,22 @@ html body main article:not(:has(section))>h2:nth-of-type(3)::before{animation:fi
 html body main #psikodinamik-terapi-rehberi{--chapterB:url(/images/glass-emotion.webp)}
 
 html body #reel .film .still:first-child{background-image:url(/images/story.webp)}
+/* Keep the photographic scene independent of the reading surface. */
+html body #reel .film:after{background:linear-gradient(90deg,rgba(6,10,14,.82),rgba(6,10,14,.59) 45%,rgba(6,10,14,.20) 70%,transparent),linear-gradient(0deg,#060a0fb5,transparent 95%)}
+html body main h1:not(#scene *,#reel *){--shade:linear-gradient(0deg,#040911f7 0%,#060b12d6 31%,#060b1285 57%,transparent 100%),linear-gradient(90deg,#03091240,transparent 90%)}
+html body .human-feature,html body .landscape{background-image:linear-gradient(0deg,#03080bf7 0%,#070e12c2 48%,#070e1240 100%),var(--chapterB)}
+html body footer{color:var(--ink);background-color:var(--paper)}
+html body footer :is(p,a,span,small,h2,strong){color:var(--ink)}
+html body footer p{font-size:15px;line-height:1.7}
+html body footer a:not(.brand){font-size:15px;line-height:1.6}
+html body footer a{ text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--ink) 45%,transparent);text-underline-offset:.24em }
+html body footer .brand{text-decoration:none}
+@media(max-width:800px){
+html body #reel .film:after{background:linear-gradient(0deg,#040910fd,#060b12e8 40%,#070c139c 68%,#06091114 96%)}
+html body main h1:not(#scene *,#reel *){--shade:linear-gradient(0deg,#030811fa,#060a12db 38%,#060b1296 63%,transparent 100%),linear-gradient(90deg,#04081137,transparent)}
+html body #reel .caption p{font-size:16px;line-height:1.55}
+body>header nav:not(.wrap),body>aside nav,.navlinks{font-size:13px;gap:7px 14px}
+html body footer{padding-bottom:85px}
+}
+
+@media(max-width:800px){html body #reel .film .still:first-child{background-position:50% 44%}}
