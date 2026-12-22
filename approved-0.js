@@ -3,7 +3,7 @@ window.mountApproved=function(el){
  const style=document.createElement('style')
  style.textContent=`
 html body *{font-style:normal!important}
-#reel{--ink:#052930;--light:#9ee9df;--pos:0;--mid:0;--end:0;background:var(--ink);color:white;position:relative;isolation:isolate;text-align:left;width:100%;max-width:none}
+#reel{display:block!important;padding:0!important;--ink:#052930;--light:#9ee9df;--pos:0;--mid:0;--end:0;background:var(--ink);color:white;position:relative;isolation:isolate;text-align:left;width:100%;max-width:none}
 #reel .track{height:225svh}
 #reel .stage{position:sticky;top:0;min-height:100svh;display:flex;align-items:center;padding:6rem 7vw;overflow:clip;isolation:isolate}
 #reel .film,#reel .still,#reel .film:after{position:absolute;inset:0}
