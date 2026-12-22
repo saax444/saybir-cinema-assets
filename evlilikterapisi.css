@@ -637,3 +637,7 @@ html body main:not(:has(#reel)) :is(.article,.article-head,article){padding-bloc
 html body main #reel .notes{gap:24px}
 }
 @media(min-width:961px){html body main #evlilik-iliski-rehberi::before{height:clamp(260px,26vw,420px);margin-bottom:32px}}
+html:has(link[rel="canonical"][href$="/evlilikte-catismalar"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 72%!important;aspect-ratio:1.85}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body main :is(article,.article) h2{text-align:left;margin-inline:0}
+html:has(link[rel="canonical"][href$="/iletisim"]) body main :is(article,.article) h2{text-align:left;margin-inline:0}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body main :is(article,.article) h2{text-align:left;margin-inline:0}

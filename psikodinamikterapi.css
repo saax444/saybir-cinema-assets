@@ -664,3 +664,6 @@ html body main .articlegrid article>.reviewed-by{margin-bottom:0;padding-bottom:
 @media(max-width:700px){html body main .articlegrid article{padding-top:0}html body main .crumb{margin-bottom:12px}}
 html body main .articlegrid aside.side{border-top:0;padding-top:0}
 html body main .articlegrid article>.reviewed-by{border-top:0;padding-top:0}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 12%!important;border-radius:20% 20% 0 0}
+html:has(link[rel="canonical"][href$="/terapi-sureci"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 12%!important;border-radius:20% 20% 0 0}
+@media(min-width:961px){html body main:has(#reel) section.directory:not([id]):not(:has(.grid))>:is(h2,h3,p){max-width:760px;margin-inline:auto}}

@@ -668,3 +668,8 @@ html body main:not(:has(#reel)) .trail{gap:6px 14px;padding-block:12px;margin-bl
 html body main:not(:has(#reel)) :is(.article,.article-head,article){padding-block:24px}
 html body main #reel .notes{gap:24px}
 }
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 40%!important;aspect-ratio:1.88}
+html:has(link[rel="canonical"][href$="/psikoterapi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 16%!important;aspect-ratio:1.92}
+@media(min-width:1200px){html body main:has(#reel) .index:has(>a:nth-child(16)){grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}}
+@media(min-width:760px) and (max-width:1199px){html body main:has(#reel) .index:has(>a:nth-child(16)){grid-template-columns:repeat(2,minmax(0,1fr))}}
+html body main #reel .notes .routes a[href="/benlik-algisi"]::before{background-position:50% 65%}

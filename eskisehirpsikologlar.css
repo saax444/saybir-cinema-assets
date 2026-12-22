@@ -697,3 +697,7 @@ html body main.article>section:not([id])>h2+p{margin-top:0}
 html body main.article>section:not([id])>p:last-child{margin-bottom:0}
 }
 @media(min-width:960px){html body main.article:not(:has(#reel))>section:not([id])>h2:first-child::before{display:none}}
+html:has(link[rel="canonical"][href$="/cocuk-psikolojisi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 10%!important;border-radius:clamp(22px,4vw,70px) clamp(22px,4vw,70px) 0 0;aspect-ratio:1.26}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 16%!important;border-radius:clamp(22px,4vw,70px) clamp(22px,4vw,70px) 0 0;aspect-ratio:1.26}
+html:has(link[rel="canonical"][href$="/kusaklar-arasinda-eskisehir"]) body main h1:not(#scene *,#reel *)::before{background-position:55% 22%!important;border-radius:clamp(22px,4vw,70px) clamp(22px,4vw,70px) 0 0;aspect-ratio:1.26}
+html:has(link[rel="canonical"][href$="/psikolog-secimi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 16%!important;border-radius:clamp(22px,4vw,70px) clamp(22px,4vw,70px) 0 0;aspect-ratio:1.26}

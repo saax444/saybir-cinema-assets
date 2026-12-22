@@ -608,3 +608,4 @@ html body main:not(:has(#reel)) :is(.article,.article-head,article){padding-bloc
 html body main #reel .notes{gap:24px}
 }
 html body main.article>section:not([id]){padding-block:6px}html body main.article>section:not([id])>h2{border-top:0;padding-top:0}
+html:has(link[rel="canonical"][href$="/ofke-kontrolu"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 12%!important;}

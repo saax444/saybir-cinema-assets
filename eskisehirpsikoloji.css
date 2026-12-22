@@ -616,3 +616,8 @@ html body main:not(:has(#reel)) .trail{gap:6px 14px;padding-block:12px;margin-bl
 html body main:not(:has(#reel)) :is(.article,.article-head,article){padding-block:24px}
 html body main #reel .notes{gap:24px}
 }
+@media(min-width:900px){html body main section.statement{display:grid;grid-template-columns:1fr 1.65fr;align-items:start;gap:6vw}html body main section.statement h2{margin:0;font-size:clamp(40px,4.6vw,78px)}}
+html:has(link[rel="canonical"][href$="/cift-iliskileri"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 20%!important;aspect-ratio:2.05}
+html:has(link[rel="canonical"][href$="/sosyal-yasam"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 20%!important;aspect-ratio:2.05}
+html:has(link[rel="canonical"][href$="/stres"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 20%!important;aspect-ratio:2.05}
+html:has(link[rel="canonical"][href$="/sosyal-yasam"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 5%!important;aspect-ratio:1.9}

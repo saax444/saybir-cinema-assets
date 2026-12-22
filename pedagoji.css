@@ -640,3 +640,8 @@ html body main:not(:has(#reel)) .trail{gap:6px 14px;padding-block:12px;margin-bl
 html body main:not(:has(#reel)) :is(.article,.article-head,article){padding-block:24px}
 html body main #reel .notes{gap:24px}
 }
+@media(min-width:961px){
+html body main h1:not(#scene *,#reel *){justify-content:flex-start;column-gap:5%}
+html body main:has(#reel) section.directory:not([id])> :is(h2,h3,p){max-width:760px;margin-inline:auto}
+html body main:has(#reel) section.directory:not([id])>.section-head{margin-top:48px}
+}
