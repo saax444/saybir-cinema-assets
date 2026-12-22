@@ -58,6 +58,15 @@ html body #reel .meter div{box-shadow:0 0 16px var(--light)}
 }
 html body #reel .film:after{background:linear-gradient(90deg,#050912ee,#070912bb 42%,transparent 84%),linear-gradient(0deg,#0609109c,transparent 55%)}
 @media(max-width:800px){html body #reel .film:after{background:linear-gradient(0deg,#040810fc,#050911df 40%,#03081288 60%,transparent 94%)}}
+@media(max-width:800px){
+html body #reel .stage{padding:24svh 6vw max(11svh,78px)}
+html body #reel .caption{padding-right:clamp(34px,calc(57px - 6vw),42px);box-sizing:border-box}
+html body #reel .caption .actions{gap:9px}
+html body #reel .film:after{background:linear-gradient(0deg,#030710fc,#040913ed 39%,#040912ae 61%,#03071420 93%)}
+}
+@media(min-width:801px){
+html body #reel .film:after{background:linear-gradient(90deg,#050912ee,#070912ca 44%,#06091288 61%,transparent 84%),linear-gradient(0deg,#0609109c,transparent 55%)}
+}
 
 html:has(link[rel="canonical"][href$="/aile-danismanligi"]) body :is(.article,.article-head,article){--one:url(/images/family.webp);--two:url(/images/hero.webp);--three:url(/images/teen.webp);}
 html:has(link[rel="canonical"][href$="/cocuk-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/child.webp);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
