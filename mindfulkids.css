@@ -459,3 +459,62 @@ html:has(link[rel="canonical"][href$="/ofke-kontrolu"]) body main h1:not(#scene 
 html:has(link[rel="canonical"][href$="/okul-uyumu"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1594608661623-aa0bd3a69d98?w=1350&fit=max&fm=webp&q=81");--focus:35%}
 html body main #reel .film .still:nth-child(2){background-image:url("https://images.unsplash.com/photo-1549737221-bef65e2604a6?w=1350&fit=max&fm=webp&q=81")!important}
 html body main #reel .film .still:nth-child(3){background-image:url("https://images.unsplash.com/photo-1627764940620-90393d0e8c34?w=1350&fit=max&fm=webp&q=81")!important}
+/* Art direction */
+html:root,html body main #reel{--paper:#eef5e5;--ink:#214334;--accent:#446328;--rule:color-mix(in srgb,#214334 20%,#eef5e5);--muted:color-mix(in srgb,#214334 82%,#eef5e5)}
+html body{background:var(--paper);color:var(--ink)}
+html body main #reel .track{height:238svh}
+html body main #reel .stage{align-items:center;background:var(--paper);padding:5vw 6vw}
+html body main #reel .caption{width:41vw;transform:none}
+html body main #reel h1{font-size:clamp(38px,4.4vw,85px);line-height:1.04}
+html body main #reel .still{bottom:0!important}
+html body main #reel .film{background:var(--ink)}
+html body main #reel .meter{bottom:4%;height:2px}
+html body main #reel .still:not(:first-child){opacity:clamp(0,calc(5 * var(--step)),1);clip-path:circle(calc(73% * var(--step)) at center)!important}
+html body main #reel .still:first-child{transform:scale(calc(1 + .23 * var(--pos)))}
+html body main #reel .still:nth-child(n+2){transform:scale(calc(1.19 - .18 * var(--step)))}
+html body main #reel .actions a:focus-visible{outline:2px solid currentColor}
+html body main #reel .epilogue{background:var(--paper)}
+html body main :is(article,.article) h2{color:var(--ink);letter-spacing:-.032em}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+@keyframes arrive{from{transform:translateY(25px);opacity:.74}to{transform:none;opacity:1}}
+html body main :is(article,.article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}}
+html body main #reel .caption,html body main #reel .caption :is(h1,p,.kicker),html body main #reel .caption .actions a:first-child,html body main #reel .caption .actions a:first-child:hover{color:var(--ink)}
+html body main #reel .film:after{background:none}
+html body main #reel .meter{background:var(--rule)}html body main #reel .meter div{background:var(--accent)}
+
+html body main #reel .stage{justify-content:center;background:radial-gradient(circle at 50% 30%,#fffef3,#e5f1da)}
+html body main #reel .film{position:relative;inset:auto;width:min(34vw,58svh);height:min(34vw,58svh);border-radius:50%;box-shadow:0 0 0 calc(1vw + var(--pos)*2vw) #7aa87b22,0 0 0 calc(3vw + var(--pos)*3vw) #7aa87b15;margin-right:10vw}
+html body main #reel .caption{width:37vw}
+html body main #reel .meter{display:none}
+html body main #reel .cutaway{border-radius:50%;height:auto;aspect-ratio:1}
+html body>:is(header,aside:has(nav)){background:#e8f2de;border:none}
+
+
+html body main h1:not(#scene *,#reel *)::before{width:36%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 10px #dcebd3}
+html body main h1:not(#scene *,#reel *){font-weight:390!important}
+
+@media(max-width:900px){
+html body main #reel .stage{padding:32px 6vw 60px;min-height:90svh;flex-direction:column;justify-content:center;gap:26px}
+html body main #reel .caption{width:100%;margin:0;padding:0;transform:none}
+html body main #reel h1{font-size:clamp(32px,8.3vw,54px);margin:14px 0}
+html body main #reel .caption p{font-size:16px;margin:0 0 14px}
+html body main #reel .film{position:relative;inset:auto;width:100%;height:clamp(220px,36svh,440px);flex:none}
+html body main #reel .film:after{background:none}
+html body main #reel .epilogue{display:flex;flex-direction:column;align-items:stretch}
+html body main #reel .cutaway{width:100%;height:62vw}
+html body main h1:not(#scene *,#reel *){width:100%!important;left:auto;transform:none;font-size:clamp(26px,6.6vw,40px)!important;gap:20px;align-items:flex-start}
+html body main h1:not(#scene *,#reel *)::before{width:100%;aspect-ratio:1.65}
+html body main #reel .film{width:60vw;height:60vw;margin:0 0 8px}html body main #reel .caption{text-align:center}html body main #reel .caption :is(.actions,.kicker){justify-content:center}html body main h1:not(#scene *,#reel *)::before{width:62%;aspect-ratio:1;align-self:center}
+}
+@media(prefers-reduced-motion:reduce),(max-height:620px){html body main #reel .track{height:auto}html body main #reel .stage{position:relative}html body main #reel .film .still{transform:none!important}}
+
+html body main :is(.article,article) .paper{border:none;background:#fffef6;padding:clamp(20px,4vw,48px);border-radius:36px}
+ html body main :is(.grid,.featured-grid,.featured,.index,.story-list,.editorial-grid)>a{border:none;background:#fffef8;border-radius:36px;padding:26px}
+ html body main :is(.article,article) h2{font-weight:425;line-height:1.28}
+ html body main #reel .epilogue{background:#dcecd6}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ @keyframes chapterPhoto{0%{clip-path:circle(28% at center);filter:saturate(.6);background-position:50% 25%}38%,60%{clip-path:inset(0);filter:saturate(1);background-position:50% 43%}100%{clip-path:inset(6% 3%);background-position:50% 65%}}
+ html body main #reel .cutaway,html body main h1:not(#scene *,#reel *)::before{animation:chapterPhoto linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+ @keyframes readProgress{from{scale:0 1}to{scale:1 1}}
+ body:not(:has(#reel))::after{content:"";position:fixed;inset:0 0 auto;z-index:99;height:3px;pointer-events:none;background:var(--accent);transform-origin:left;animation:readProgress linear both;animation-timeline:scroll(root)}
+ }}

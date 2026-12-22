@@ -497,3 +497,67 @@ html:has(link[rel="canonical"][href$="/stres"]) body main h1:not(#scene *,#reel 
 html:has(link[rel="canonical"][href$="/yetiskinlik"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1621011563377-38ae7ac65701?w=1350&fit=max&fm=webp&q=81");--focus:35%}
 html body main #reel .film .still:nth-child(2){background-image:url("https://images.unsplash.com/photo-1529180979161-06b8b6d6f2be?w=1350&fit=max&fm=webp&q=81")!important}
 html body main #reel .film .still:nth-child(3){background-image:url("https://images.unsplash.com/photo-1779467286601-b57aee8cb966?w=1350&fit=max&fm=webp&q=81")!important}
+/* Art direction */
+html:root,html body main #reel{--paper:#f7f4ed;--ink:#342e27;--accent:#7e4221;--rule:color-mix(in srgb,#342e27 20%,#f7f4ed);--muted:color-mix(in srgb,#342e27 82%,#f7f4ed)}
+html body{background:var(--paper);color:var(--ink)}
+html body main #reel .track{height:238svh}
+html body main #reel .stage{align-items:center;background:var(--paper);padding:5vw 6vw}
+html body main #reel .caption{width:41vw;transform:none}
+html body main #reel h1{font-size:clamp(38px,4.4vw,85px);line-height:1.04}
+html body main #reel .still{bottom:0!important}
+html body main #reel .film{background:var(--ink)}
+html body main #reel .meter{bottom:4%;height:2px}
+html body main #reel .still:not(:first-child){opacity:clamp(0,calc(5 * var(--step)),1);clip-path:inset(0 calc(50% - 50% * var(--step)))!important}
+html body main #reel .still:first-child{transform:scale(calc(1 + .23 * var(--pos)))}
+html body main #reel .still:nth-child(n+2){transform:scale(calc(1.19 - .18 * var(--step)))}
+html body main #reel .actions a:focus-visible{outline:2px solid currentColor}
+html body main #reel .epilogue{background:var(--paper)}
+html body main :is(article,.article) h2{color:var(--ink);letter-spacing:-.032em}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+@keyframes arrive{from{transform:translateY(25px);opacity:.74}to{transform:none;opacity:1}}
+html body main :is(article,.article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}}
+html body main #reel .caption,html body main #reel .caption :is(h1,p,.kicker),html body main #reel .caption .actions a:first-child,html body main #reel .caption .actions a:first-child:hover{color:var(--ink)}
+html body main #reel .film:after{background:none}
+html body main #reel .meter{background:var(--rule)}html body main #reel .meter div{background:var(--accent)}
+
+html body>:is(header,aside:has(nav)){border-block:3px double var(--ink)}
+html body main #reel .stage{flex-direction:column;justify-content:center;text-align:center;padding:3vw 7vw;gap:3vw}
+html body main #reel .caption{order:-1;width:100%}
+html body main #reel .caption p{max-width:70ch;margin:0 auto 15px}
+html body main #reel :is(.actions,.kicker){justify-content:center}
+html body main #reel h1{font-size:6.4vw;margin:14px auto;max-width:none;letter-spacing:-.065em}
+html body main #reel .film{position:relative;inset:auto;width:100%;height:37svh}
+html body main #reel .film:after{background:linear-gradient(90deg,transparent 32%,var(--paper) 32% 33%,transparent 33% 67%,var(--paper) 67% 68%,transparent 68%)}
+html body main #reel .meter{display:none}
+html body main #reel .epilogue{border-block:1px solid var(--ink)}
+
+
+html body main h1:not(#scene *,#reel *){flex-direction:column-reverse;gap:25px;text-align:center!important;border-top:3px double var(--ink)!important;padding-top:24px!important}
+html body main h1:not(#scene *,#reel *)::before{width:100%;aspect-ratio:2.9;filter:sepia(.26);border-radius:0}
+
+@media(max-width:900px){
+html body main #reel .stage{padding:32px 6vw 60px;min-height:90svh;flex-direction:column;justify-content:center;gap:26px}
+html body main #reel .caption{width:100%;margin:0;padding:0;transform:none}
+html body main #reel h1{font-size:clamp(32px,8.3vw,54px);margin:14px 0}
+html body main #reel .caption p{font-size:16px;margin:0 0 14px}
+html body main #reel .film{position:relative;inset:auto;width:100%;height:clamp(220px,36svh,440px);flex:none}
+html body main #reel .film:after{background:none}
+html body main #reel .epilogue{display:flex;flex-direction:column;align-items:stretch}
+html body main #reel .cutaway{width:100%;height:62vw}
+html body main h1:not(#scene *,#reel *){width:100%!important;left:auto;transform:none;font-size:clamp(26px,6.6vw,40px)!important;gap:20px;align-items:flex-start}
+html body main h1:not(#scene *,#reel *)::before{width:100%;aspect-ratio:1.65}
+html body main h1:not(#scene *,#reel *){align-items:center}html body main #reel .film{height:31svh}html body main #reel .film:after{background:none}
+}
+@media(prefers-reduced-motion:reduce),(max-height:620px){html body main #reel .track{height:auto}html body main #reel .stage{position:relative}html body main #reel .film .still{transform:none!important}}
+
+html body main :is(.article,article) h2{padding-block:14px;border-block:1px solid var(--rule);font-weight:450}
+ html body main :is(.article,article) .trail{border-block:3px double var(--rule)}
+ html body main :is(.grid,.featured-grid,.featured,.index,.story-list,.editorial-grid)>a{border-top:3px double var(--ink)}
+ html body main #reel .cutaway{filter:grayscale(.8)}
+ @media(min-width:1000px){html body main #reel .epilogue{grid-template-columns:1fr 38%}html body main #reel .notes{grid-area:1/1}html body main #reel .cutaway{grid-area:1/2}}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ @keyframes chapterPhoto{0%{clip-path:inset(0 0 0 28%);filter:saturate(.6);background-position:50% 25%}38%,60%{clip-path:inset(0);filter:saturate(1);background-position:50% 43%}100%{clip-path:inset(6% 3%);background-position:50% 65%}}
+ html body main #reel .cutaway,html body main h1:not(#scene *,#reel *)::before{animation:chapterPhoto linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+ @keyframes readProgress{from{scale:0 1}to{scale:1 1}}
+ body:not(:has(#reel))::after{content:"";position:fixed;inset:0 0 auto;z-index:99;height:3px;pointer-events:none;background:var(--accent);transform-origin:left;animation:readProgress linear both;animation-timeline:scroll(root)}
+ }}

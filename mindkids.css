@@ -466,3 +466,66 @@ html:has(link[rel="canonical"][href$="/psikolog-secimi"]) body main h1:not(#scen
 html:has(link[rel="canonical"][href$="/sosyal-beceriler"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1614113036347-9f60df80730a?w=1350&fit=max&fm=webp&q=81");--focus:35%}
 html body main #reel .film .still:nth-child(2){background-image:url("https://images.unsplash.com/photo-1564429238817-393bd4286b2d?w=1350&fit=max&fm=webp&q=81")!important}
 html body main #reel .film .still:nth-child(3){background-image:url("https://images.unsplash.com/photo-1587323655395-b1c77a12c89a?w=1350&fit=max&fm=webp&q=81")!important}
+/* Art direction */
+html:root,html body main #reel{--paper:#fff9e9;--ink:#173655;--accent:#9c361b;--rule:color-mix(in srgb,#173655 20%,#fff9e9);--muted:color-mix(in srgb,#173655 82%,#fff9e9)}
+html body{background:var(--paper);color:var(--ink)}
+html body main #reel .track{height:238svh}
+html body main #reel .stage{align-items:center;background:var(--paper);padding:5vw 6vw}
+html body main #reel .caption{width:41vw;transform:none}
+html body main #reel h1{font-size:clamp(38px,4.4vw,85px);line-height:1.04}
+html body main #reel .still{bottom:0!important}
+html body main #reel .film{background:var(--ink)}
+html body main #reel .meter{bottom:4%;height:2px}
+html body main #reel .still:not(:first-child){opacity:clamp(0,calc(5 * var(--step)),1);clip-path:inset(0 calc(100% - var(--step)*100%) 0 0 round 20px)!important}
+html body main #reel .still:first-child{transform:scale(calc(1 + .23 * var(--pos)))}
+html body main #reel .still:nth-child(n+2){transform:scale(calc(1.19 - .18 * var(--step)))}
+html body main #reel .actions a:focus-visible{outline:2px solid currentColor}
+html body main #reel .epilogue{background:var(--paper)}
+html body main :is(article,.article) h2{color:var(--ink);letter-spacing:-.032em}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+@keyframes arrive{from{transform:translateY(25px);opacity:.74}to{transform:none;opacity:1}}
+html body main :is(article,.article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}}
+html body main #reel .caption,html body main #reel .caption :is(h1,p,.kicker),html body main #reel .caption .actions a:first-child,html body main #reel .caption .actions a:first-child:hover{color:var(--ink)}
+html body main #reel .film:after{background:none}
+html body main #reel .meter{background:var(--rule)}html body main #reel .meter div{background:var(--accent)}
+
+html body>:is(header,aside:has(nav)){border-bottom:5px solid #ffc85d}
+html body main #reel .stage{background:radial-gradient(circle at 87% 15%,#f4af4b 0 7%,transparent 7.1%),radial-gradient(circle at 57% 81%,#93cabb 0 8%,transparent 8.1%)}
+html body main #reel .film{inset:13% 7% 15% 54%;border-radius:24px;transform:rotate(calc(4deg - var(--pos)*8deg));box-shadow:0 0 0 10px white,0 15px 44px #603a1c30}
+html body main #reel .caption{width:43vw}
+html body main #reel h1{font-weight:690}
+html body main #reel .actions a:first-child{background:#ffcf66;border:0;padding:14px 18px;border-radius:16px}
+html body main #reel .cutaway{border-radius:48px 6px}
+html body main #reel .meter div{background:#c14e27}
+
+
+html body main h1:not(#scene *,#reel *){font-weight:650!important;padding:4%!important;background:#fdeac3!important;border-radius:26px}
+html body main h1:not(#scene *,#reel *)::before{border-radius:24px;rotate:2deg;border:6px solid white;box-sizing:border-box}
+
+@media(max-width:900px){
+html body main #reel .stage{padding:32px 6vw 60px;min-height:90svh;flex-direction:column;justify-content:center;gap:26px}
+html body main #reel .caption{width:100%;margin:0;padding:0;transform:none}
+html body main #reel h1{font-size:clamp(32px,8.3vw,54px);margin:14px 0}
+html body main #reel .caption p{font-size:16px;margin:0 0 14px}
+html body main #reel .film{position:relative;inset:auto;width:100%;height:clamp(220px,36svh,440px);flex:none}
+html body main #reel .film:after{background:none}
+html body main #reel .epilogue{display:flex;flex-direction:column;align-items:stretch}
+html body main #reel .cutaway{width:100%;height:62vw}
+html body main h1:not(#scene *,#reel *){width:100%!important;left:auto;transform:none;font-size:clamp(26px,6.6vw,40px)!important;gap:20px;align-items:flex-start}
+html body main h1:not(#scene *,#reel *)::before{width:100%;aspect-ratio:1.65}
+html body main #reel .film{order:2;width:88%;height:30svh;margin-top:8px}html body main #reel .caption{order:1}html body main #reel .stage{background:#fff7e2}html body main h1:not(#scene *,#reel *)::before{rotate:0deg}
+}
+@media(prefers-reduced-motion:reduce),(max-height:620px){html body main #reel .track{height:auto}html body main #reel .stage{position:relative}html body main #reel .film .still{transform:none!important}}
+
+html body main :is(.grid,.featured-grid,.featured,.index,.story-list,.editorial-grid)>a{border:none;padding:26px;border-radius:12px 32px;background:#ffe8b9}
+ html body main :is(.grid,.featured-grid,.featured,.index,.story-list,.editorial-grid)>a:nth-child(3n+2){background:#d9eee8}
+ html body main :is(.grid,.featured-grid,.featured,.index,.story-list,.editorial-grid)>a:nth-child(3n){background:#f9ddcb}
+ html body main :is(.article,article) h2{font-weight:675;border-left:7px solid #ffc85d;padding-left:14px}
+ html body main :is(.article,article) .trail{padding:16px;background:#e2eee9;border:0;border-radius:16px}
+ html body main #reel .epilogue{background:#fae5c4}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ @keyframes chapterPhoto{0%{clip-path:inset(10% 12% round 38px);filter:saturate(.6);background-position:50% 25%}38%,60%{clip-path:inset(0);filter:saturate(1);background-position:50% 43%}100%{clip-path:inset(6% 3%);background-position:50% 65%}}
+ html body main #reel .cutaway,html body main h1:not(#scene *,#reel *)::before{animation:chapterPhoto linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+ @keyframes readProgress{from{scale:0 1}to{scale:1 1}}
+ body:not(:has(#reel))::after{content:"";position:fixed;inset:0 0 auto;z-index:99;height:3px;pointer-events:none;background:var(--accent);transform-origin:left;animation:readProgress linear both;animation-timeline:scroll(root)}
+ }}
