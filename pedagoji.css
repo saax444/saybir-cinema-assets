@@ -391,3 +391,29 @@ html body footer{padding-bottom:85px}
 }
 
 @media(max-width:800px){html body #reel .film .still:first-child{background-position:50% 44%}}
+/* Directory of covers */
+html:has(link[rel="canonical"][href$="/aile-danismanligi"]) body :is(.article,.article-head,article){--one:url(/images/family.webp);--two:url(/images/hero.webp);--three:url(/images/teen.webp);}
+html:has(link[rel="canonical"][href$="/cocuk-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1769072385024-c962e061c523);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/cocuklarda-kaygi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1513542789411-b6a5d4f31634);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/davranis-sorunlari"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1784116740430-8a5ebc57cddf);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/egitim-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1654018590184-13b2ed8dcd2e);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/teen.webp);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/gelisim-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1730382625230-3756013c515c);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1787580109245-061f6f7c0165);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/iletisim"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1620275765334-4ed948bb4502);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1503676260728-1c00da094a0b);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/kaynaklar"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1777144159742-a138f0f7f7dc);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/makaleler"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1759357001109-7c4f09b78b33);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/ogrenme-guclukleri"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1787580116825-2e83592457ad);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/pedagog-psikolog"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1667687435942-4fdff73a3ed6);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/pedagoji"]) body :is(.article,.article-head,article){--one:url(/images/hero.webp);--two:url(/images/family.webp);--three:url(/images/editorial/photo-1774354669545-6265156237d4);}
+html:has(link[rel="canonical"][href$="/psikolojik-degerlendirme"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1774354669545-6265156237d4);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+html:has(link[rel="canonical"][href$="/uzman-secimi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1779682663979-df3179ce580d);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
+@media(max-width:800px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;padding:11px 20px;gap:8px;font-size:14px;margin:18px auto 28px}
+html body footer{padding-bottom:32px}
+html body .article .trail a,html body article .trail a{font-size:15px;line-height:1.55}
+}
+html body footer .brand{line-height:1.3}
+html body #reel .kicker{letter-spacing:.085em;font-size:12px}
+html body #reel .caption p{font-weight:435}

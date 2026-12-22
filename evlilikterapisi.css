@@ -390,3 +390,27 @@ html body footer{padding-bottom:85px}
 }
 
 @media(max-width:800px){html body #reel .film .still:first-child{background-position:50% 44%}}
+/* Directory of covers */
+html:has(link[rel="canonical"][href$="/aile-iliskileri"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1542574929305-245cb48f9c87);--two:url(/images/iletisim.webp);--three:url(/images/guven.webp);}
+html:has(link[rel="canonical"][href$="/bosanma-sureci"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1572376985751-4bb67485b5fe);--two:url(/images/beklentiler.webp);--three:url(/images/iletisim.webp);}
+html:has(link[rel="canonical"][href$="/cift-terapisi"]) body :is(.article,.article-head,article){--one:url(/images/iletisim.webp);--two:url(/images/beklentiler.webp);--three:url(/images/editorial/photo-1564020435666-f67ed5319a32);}
+html:has(link[rel="canonical"][href$="/duygusal-yakinlik"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1564020435666-f67ed5319a32);--two:url(/images/beklentiler.webp);--three:url(/images/iletisim.webp);}
+html:has(link[rel="canonical"][href$="/evlilik-oncesi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1465495976277-4387d4b0b4c6);--two:url(/images/iletisim.webp);--three:url(/images/guven.webp);}
+html:has(link[rel="canonical"][href$="/evlilik-terapisi"]) body :is(.article,.article-head,article){--one:url(/images/beklentiler.webp);--two:url(/images/iletisim.webp);--three:url(/images/editorial/photo-1606800052052-a08af7148866);}
+html:has(link[rel="canonical"][href$="/evlilikte-beklentiler"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1606800052052-a08af7148866);--two:url(/images/iletisim.webp);--three:url(/images/guven.webp);}
+html:has(link[rel="canonical"][href$="/evlilikte-catismalar"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1516349935484-52a0d805fdb1);--two:url(/images/beklentiler.webp);--three:url(/images/guven.webp);}
+html:has(link[rel="canonical"][href$="/evlilikte-iletisim"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1782786660893-d2fd16cb49b7);--two:url(/images/beklentiler.webp);--three:url(/images/guven.webp);}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1487530811176-3780de880c2d);--two:url(/images/beklentiler.webp);--three:url(/images/iletisim.webp);}
+html:has(link[rel="canonical"][href$="/iletisim"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1529634597503-139d3726fed5);--two:url(/images/beklentiler.webp);--three:url(/images/guven.webp);}
+html:has(link[rel="canonical"][href$="/iliskilerde-empati"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1480618376353-2950ee462b17);--two:url(/images/beklentiler.webp);--three:url(/images/guven.webp);}
+html:has(link[rel="canonical"][href$="/iliskilerde-guven"]) body :is(.article,.article-head,article){--one:url(/images/guven.webp);--two:url(/images/beklentiler.webp);--three:url(/images/iletisim.webp);}
+html:has(link[rel="canonical"][href$="/iliskilerde-sinirlar"]) body :is(.article,.article-head,article){--one:url(/images/approved.webp);--two:url(/images/beklentiler.webp);--three:url(/images/iletisim.webp);}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1768587732215-7630a6d1c057);--two:url(/images/beklentiler.webp);--three:url(/images/iletisim.webp);}
+@media(max-width:800px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;padding:11px 20px;gap:8px;font-size:14px;margin:18px auto 28px}
+html body footer{padding-bottom:32px}
+html body .article .trail a,html body article .trail a{font-size:15px;line-height:1.55}
+}
+html body footer .brand{line-height:1.3}
+html body #reel .kicker{letter-spacing:.085em;font-size:12px}
+html body #reel .caption p{font-weight:435}

@@ -384,3 +384,22 @@ html body footer{padding-bottom:85px}
 }
 
 @media(max-width:800px){html body #reel .film .still:first-child{background-position:63% 44%}}
+/* Directory of covers */
+html:has(link[rel="canonical"][href$="/aile-iletisimi"]) body :is(.article,.article-head,article){--one:url(/images/family-new.webp);--two:url(/images/digital.webp);--three:url(/images/hero.webp);}
+html:has(link[rel="canonical"][href$="/akran-zorbaligi"]) body :is(.article,.article-head,article){--one:url(/images/social.webp);--two:url(/images/digital.webp);--three:url(/images/hero.webp);}
+html:has(link[rel="canonical"][href$="/ebeveyn-rehberi"]) body :is(.article,.article-head,article){--one:url(/images/emotion.webp);--two:url(/images/digital.webp);--three:url(/images/hero.webp);}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/teen.webp);--two:url(/images/digital.webp);--three:url(/images/hero.webp);}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body :is(.article,.article-head,article){--one:url(/images/hero.webp);--two:url(/images/digital.webp);--three:url(/images/editorial/photo-1618366712010-f4ae9c647dcb);}
+html:has(link[rel="canonical"][href$="/iletisim"]) body :is(.article,.article-head,article){--one:url(/images/digital.webp);--two:url(/images/hero.webp);--three:url(/images/editorial/photo-1618366712010-f4ae9c647dcb);}
+html:has(link[rel="canonical"][href$="/makaleler"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1618366712010-f4ae9c647dcb);--two:url(/images/digital.webp);--three:url(/images/hero.webp);}
+html:has(link[rel="canonical"][href$="/ofke-kontrolu"]) body :is(.article,.article-head,article){--one:url(/images/outlook.webp);--two:url(/images/digital.webp);--three:url(/images/hero.webp);}
+html:has(link[rel="canonical"][href$="/sinav-kaygisi"]) body :is(.article,.article-head,article){--one:url(/images/school.webp);--two:url(/images/digital.webp);--three:url(/images/hero.webp);}
+@media(max-width:800px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;padding:11px 20px;gap:8px;font-size:14px;margin:18px auto 28px}
+html body footer{padding-bottom:32px}
+html body .article .trail a,html body article .trail a{font-size:15px;line-height:1.55}
+}
+html body footer .brand{line-height:1.3}
+html body #reel .kicker{letter-spacing:.085em;font-size:12px}
+html body #reel .caption p{font-weight:435}
+html body #reel .film .still:first-child{background-position:65% 30%}

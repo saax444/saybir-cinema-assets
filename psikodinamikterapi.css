@@ -392,3 +392,29 @@ html body footer{padding-bottom:85px}
 }
 
 @media(max-width:800px){html body #reel .film .still:first-child{background-position:50% 44%}}
+/* Directory of covers */
+html:has(link[rel="canonical"][href$="/baglanma"]) body :is(.article,.article-head,article){--one:url(/images/glass-attachment.webp);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/bilincdisi"]) body :is(.article,.article-head,article){--one:url(/images/hero.webp);--two:url(/images/depth.webp);--three:url(/images/glass-room.webp);}
+html:has(link[rel="canonical"][href$="/cocukluk-deneyimleri"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1712771155644-9ce7c22790d8);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/duygusal-farkindalik"]) body :is(.article,.article-head,article){--one:url(/images/glass-emotion.webp);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1661655549176-4d5f27b7660d);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1758801305205-3974771d2a0c);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/iletisim"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1521194263619-39ecc5b55c61);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/iliskiler"]) body :is(.article,.article-head,article){--one:url(/images/glass-rain.webp);--two:url(/images/depth.webp);--three:url(/images/editorial/photo-1783945733752-53c02b16434a);}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body :is(.article,.article-head,article){--one:url(/images/depth.webp);--two:url(/images/glass-rain.webp);--three:url(/images/editorial/photo-1783945733752-53c02b16434a);}
+html:has(link[rel="canonical"][href$="/kaynaklar"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1783945733752-53c02b16434a);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/makaleler"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1766250423719-4041f462bbb5);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/psikanaliz"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1507097489474-c9212a8f8597);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/psikodinamik-terapi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1615400014497-55726234cccb);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/psikodinamik-yaklasim"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1766950136855-d11ca38fa186);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/savunma-mekanizmalari"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1448454050639-2f8d4bf26975);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/terapi-sureci"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1762803841292-4bd571730968);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+html:has(link[rel="canonical"][href$="/yetiskin-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1595236630641-81e8ded1b713);--two:url(/images/depth.webp);--three:url(/images/glass-rain.webp);}
+@media(max-width:800px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;padding:11px 20px;gap:8px;font-size:14px;margin:18px auto 28px}
+html body footer{padding-bottom:32px}
+html body .article .trail a,html body article .trail a{font-size:15px;line-height:1.55}
+}
+html body footer .brand{line-height:1.3}
+html body #reel .kicker{letter-spacing:.085em;font-size:12px}
+html body #reel .caption p{font-weight:435}

@@ -400,3 +400,40 @@ html body footer{padding-bottom:85px}
 }
 
 @media(max-width:800px){html body #reel .film .still:first-child{background-position:48% 44%}}
+/* Directory of covers */
+html:has(link[rel="canonical"][href$="/cift-ve-aile"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1733360485753-0b11ba7a3d91);--two:url(/images/park.webp);--three:url(/images/approved.webp);}
+html:has(link[rel="canonical"][href$="/cocuk-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1536293182766-c9c0c4133b55);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1526479682077-b7782947d282);--two:url(/images/park.webp);--three:url(/images/approved.webp);}
+html:has(link[rel="canonical"][href$="/eskisehir-psikolog"]) body :is(.article,.article-head,article){--one:url(/images/park.webp);--two:url(/images/story.webp);--three:url(/images/approved.webp);}
+html:has(link[rel="canonical"][href$="/eskisehirde-aile-olmak"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1668617212157-28ef95b71e25);--two:url(/images/story.webp);--three:url(/images/approved.webp);}
+html:has(link[rel="canonical"][href$="/gorusme-sureci"]) body :is(.article,.article-head,article){--one:url(/images/approved.webp);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1668617191243-8383a7951136);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/iletisim"]) body :is(.article,.article-head,article){--one:url(/images/outlook.webp);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/ilk-gorusme"]) body :is(.article,.article-head,article){--one:url(/images/story.webp);--two:url(/images/park.webp);--three:url(/images/editorial/photo-1586023492125-27b2c045efd7);}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1586023492125-27b2c045efd7);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/is-hayati-ve-sehir"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1786114310234-823db733ce44);--two:url(/images/story.webp);--three:url(/images/approved.webp);}
+html:has(link[rel="canonical"][href$="/kaygi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1769425105570-b47c0b235933);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/kaynaklar"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1610116306796-6fea9f4fae38);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/klinik-psikolog"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1776886099265-6366478b341b);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/kusaklar-arasinda-eskisehir"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1668616655746-81d1688c0ccd);--two:url(/images/story.webp);--three:url(/images/approved.webp);}
+html:has(link[rel="canonical"][href$="/odunpazari-psikoloji"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1717618389115-88db6d7d8f77);--two:url(/images/story.webp);--three:url(/images/approved.webp);}
+html:has(link[rel="canonical"][href$="/ogrenci-sehrinde-yasamak"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1541963463532-d68292c34b19);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/online-psikolog"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1506377295352-e3154d43ea9e);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/porsukun-iki-yakasi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1574656368300-5560283f97ab);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/psikolog-secimi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1533090161767-e6ffed986c88);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/psikoloji-rehberi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1524995997946-a1c2e315a42f);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/psikolojik-danismanlik"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1569813017258-b9bbf395b008);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/sehrin-icinde-yalnizlik"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1792735996250-5490085782c7);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/sik-sorulan-sorular"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1517971071642-34a2d3ecc9cd);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/stres"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1530176928500-2372a88e00b5);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/yayin-ilkeleri"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1760840415420-3123e126667c);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/yeni-bir-sehre-alisirken"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1717618389481-b26927abd876);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+html:has(link[rel="canonical"][href$="/yetiskin-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1698848826079-c33c58f02a1f);--two:url(/images/story.webp);--three:url(/images/park.webp);}
+@media(max-width:800px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;padding:11px 20px;gap:8px;font-size:14px;margin:18px auto 28px}
+html body footer{padding-bottom:32px}
+html body .article .trail a,html body article .trail a{font-size:15px;line-height:1.55}
+}
+html body footer .brand{line-height:1.3}
+html body #reel .kicker{letter-spacing:.085em;font-size:12px}
+html body #reel .caption p{font-weight:435}

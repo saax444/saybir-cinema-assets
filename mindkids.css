@@ -388,3 +388,26 @@ html body footer{padding-bottom:85px}
 }
 
 @media(max-width:800px){html body #reel .film .still:first-child{background-position:52% 44%}}
+/* Directory of covers */
+html:has(link[rel="canonical"][href$="/akran-zorbaligi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1638802538115-041e14d28d6a);--two:url(/images/playroom.webp);--three:url(/images/learning.webp);}
+html:has(link[rel="canonical"][href$="/cocuk-gelisimi"]) body :is(.article,.article-head,article){--one:url(/images/learning.webp);--two:url(/images/social.webp);--three:url(/images/playroom.webp);}
+html:has(link[rel="canonical"][href$="/ebeveyn-akademisi"]) body :is(.article,.article-head,article){--one:url(/images/family-life.webp);--two:url(/images/social.webp);--three:url(/images/playroom.webp);}
+html:has(link[rel="canonical"][href$="/ekran-kullanimi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1777351395942-96046820ddc6);--two:url(/images/social.webp);--three:url(/images/playroom.webp);}
+html:has(link[rel="canonical"][href$="/etkinlikler"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1560859251-d563a49c5e4a);--two:url(/images/social.webp);--three:url(/images/learning.webp);}
+html:has(link[rel="canonical"][href$="/iletisim"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1618842676088-c4d48a6a7c9d);--two:url(/images/social.webp);--three:url(/images/playroom.webp);}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1703581698778-2224c729135b);--two:url(/images/social.webp);--three:url(/images/playroom.webp);}
+html:has(link[rel="canonical"][href$="/okul-ve-ogrenme"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1558907353-ceb54f3882ed);--two:url(/images/social.webp);--three:url(/images/playroom.webp);}
+html:has(link[rel="canonical"][href$="/oyun-terapisi"]) body :is(.article,.article-head,article){--one:url(/images/approved.webp);--two:url(/images/social.webp);--three:url(/images/learning.webp);}
+html:has(link[rel="canonical"][href$="/oyun-ve-ogrenme"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1575364289437-fb1479d52732);--two:url(/images/social.webp);--three:url(/images/learning.webp);}
+html:has(link[rel="canonical"][href$="/ozguven"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1786507973574-032987823aaf);--two:url(/images/playroom.webp);--three:url(/images/learning.webp);}
+html:has(link[rel="canonical"][href$="/psikolog-secimi"]) body :is(.article,.article-head,article){--one:url(/images/editorial/photo-1619261529873-3c4cc299d23d);--two:url(/images/social.webp);--three:url(/images/playroom.webp);}
+html:has(link[rel="canonical"][href$="/sosyal-beceriler"]) body :is(.article,.article-head,article){--one:url(/images/social.webp);--two:url(/images/playroom.webp);--three:url(/images/learning.webp);}
+@media(max-width:800px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;padding:11px 20px;gap:8px;font-size:14px;margin:18px auto 28px}
+html body footer{padding-bottom:32px}
+html body .article .trail a,html body article .trail a{font-size:15px;line-height:1.55}
+}
+html body footer .brand{line-height:1.3}
+html body #reel .kicker{letter-spacing:.085em;font-size:12px}
+html body #reel .caption p{font-weight:435}
+html body footer::before{background-image:url(/images/approved.webp);background-position:50% 50%!important}
