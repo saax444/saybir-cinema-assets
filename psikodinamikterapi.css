@@ -626,3 +626,8 @@ html body main #scene .words{max-width:760px;margin-bottom:36px}
 html body main #scene .tag{font-size:13px;letter-spacing:.07em}
 html body main #scene .turn{margin:24px 0}
 html body main #scene .links{display:flex;flex-wrap:wrap;gap:12px}
+/* Reading clearance */
+@media(min-width:801px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;gap:8px;margin:12px auto 32px;padding:12px 22px}
+html body footer{padding-bottom:32px}
+}

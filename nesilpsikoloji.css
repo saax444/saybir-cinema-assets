@@ -656,3 +656,19 @@ html body main #scene .words{max-width:760px;margin-bottom:36px}
 html body main #scene .tag{font-size:13px;letter-spacing:.07em}
 html body main #scene .turn{margin:24px 0}
 html body main #scene .links{display:flex;flex-wrap:wrap;gap:12px}
+/* Reading clearance */
+@media(min-width:801px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;gap:8px;margin:12px auto 32px;padding:12px 22px}
+html body footer{padding-bottom:32px}
+}
+@media(min-width:1050px){
+html body main h1:not(#scene *,#reel *)::before{width:min(100%,880px);aspect-ratio:1.75}
+html body main .section.library:not([id]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5vw}
+html body main .section.library:not([id])>:not(.index){grid-column:1/-1}
+}
+html:has(link[rel="canonical"][href$="/cocukluk"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 60%!important}
+html:has(link[rel="canonical"][href$="/ergenlik"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 25%!important}
+html:has(link[rel="canonical"][href$="/gelisim-psikolojisi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 25%!important}
+html:has(link[rel="canonical"][href$="/kaygi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 24%!important}
+html:has(link[rel="canonical"][href$="/yetiskinlik"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 65%!important}
+html body main #yasam-boyu-psikoloji::before{background-image:url("https://images.unsplash.com/photo-1560707854-fb9a10eeaace?w=1350&fit=max&fm=webp&q=81")}

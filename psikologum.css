@@ -632,3 +632,21 @@ html body main #scene .words{max-width:760px;margin-bottom:36px}
 html body main #scene .tag{font-size:13px;letter-spacing:.07em}
 html body main #scene .turn{margin:24px 0}
 html body main #scene .links{display:flex;flex-wrap:wrap;gap:12px}
+/* Reading clearance */
+@media(min-width:801px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;gap:8px;margin:12px auto 32px;padding:12px 22px}
+html body footer{padding-bottom:32px}
+}
+
+html body main .arches{min-height:0;background:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+html body main .arches img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:120px 120px 8px 8px}
+html body main .arches img:nth-child(2){margin-top:18%}
+html body main #iyi-olus-rehberi::before{background-image:var(--chapterB)}
+html body main #iyi-olus-rehberi::after{background-image:var(--chapterA)}
+html:has(link[rel="canonical"][href$="/psikolojik-destek"]) body main h1:not(#scene *,#reel *)::before{aspect-ratio:1.04;background-position:center!important;width:min(100%,520px);align-self:center}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 20%!important;aspect-ratio:2}
+html:has(link[rel="canonical"][href$="/cocuk-psikolojisi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 66%!important;aspect-ratio:1.95}
+@media(min-width:1050px){
+html:has(link[rel="canonical"][href$="/psikolojik-destek"]) body main h1:not(#scene *,#reel *){flex-direction:row-reverse;align-items:center;gap:6%}
+html:has(link[rel="canonical"][href$="/psikolojik-destek"]) body main h1:not(#scene *,#reel *)::before{width:44%;margin:0}
+}

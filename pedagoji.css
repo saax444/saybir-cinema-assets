@@ -464,16 +464,16 @@ html:has(link[rel="canonical"][href$="/davranis-sorunlari"]) body main h1:not(#s
 html:has(link[rel="canonical"][href$="/egitim-psikolojisi"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini4);--focus:35%}
 html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1581726707445-75cbe4efc586?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini5);--focus:35%}
 html:has(link[rel="canonical"][href$="/gelisim-psikolojisi"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini6);--focus:35%}
-html:has(link[rel="canonical"][href$="/hakkimizda"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/hakkimizda"]) body main h1:not(#scene *,#reel *){justify-content:flex-end;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
-html:has(link[rel="canonical"][href$="/iletisim"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/iletisim"]) body main h1:not(#scene *,#reel *){justify-content:flex-end;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
-html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body main h1:not(#scene *,#reel *){justify-content:flex-end;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/hakkimizda"]) body main h1:not(#scene *,#reel *){justify-content:flex-start;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
+html:has(link[rel="canonical"][href$="/iletisim"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/iletisim"]) body main h1:not(#scene *,#reel *){justify-content:flex-start;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body main h1:not(#scene *,#reel *){justify-content:flex-start;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
 html:has(link[rel="canonical"][href$="/kaynaklar"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1777896193454-8b4863264f0b?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini7);--focus:35%}
 html:has(link[rel="canonical"][href$="/makaleler"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1778088442532-2a3ed3767931?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini8);--focus:35%}
 html:has(link[rel="canonical"][href$="/ogrenme-guclukleri"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1780844824578-d0b1a5b4b329?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini9);--focus:35%}
 html:has(link[rel="canonical"][href$="/pedagog-psikolog"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1522881451255-f59ad836fdfb?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini10);--focus:35%}
 html:has(link[rel="canonical"][href$="/pedagoji"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1780844824650-4ba9b0b46c3a?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini11);--focus:35%}
 html:has(link[rel="canonical"][href$="/psikolojik-degerlendirme"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1550592704-6c76defa9985?w=1350&fit=max&fm=webp&q=81");--preview:var(--mini12);--focus:35%}
-html:has(link[rel="canonical"][href$="/uzman-secimi"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/uzman-secimi"]) body main h1:not(#scene *,#reel *){justify-content:flex-end;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
+html:has(link[rel="canonical"][href$="/uzman-secimi"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/uzman-secimi"]) body main h1:not(#scene *,#reel *){justify-content:flex-start;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
 html body main #reel .film .still:nth-child(2){background-image:url("https://images.unsplash.com/photo-1588072432836-e10032774350?w=1350&fit=max&fm=webp&q=81")!important}
 html body main #reel .film .still:nth-child(3){background-image:url("https://images.unsplash.com/photo-1581726707445-75cbe4efc586?w=1350&fit=max&fm=webp&q=81")!important}
 /* Art direction */
@@ -617,3 +617,8 @@ html body main #scene .words{max-width:760px;margin-bottom:36px}
 html body main #scene .tag{font-size:13px;letter-spacing:.07em}
 html body main #scene .turn{margin:24px 0}
 html body main #scene .links{display:flex;flex-wrap:wrap;gap:12px}
+/* Reading clearance */
+@media(min-width:801px){
+html body .directChat{position:static;display:flex;width:fit-content;height:auto;gap:8px;margin:12px auto 32px;padding:12px 22px}
+html body footer{padding-bottom:32px}
+}
