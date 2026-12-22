@@ -128,3 +128,6 @@ html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,art
 html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
 html body main article:not(:has(section))>h2:nth-of-type(3)::before{animation:fieldOfView linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
 }}
+@media(min-width:961px){
+html body main #ergenlik-rehberi::before,html body main #ergenlik-rehberi::after{height:auto;aspect-ratio:1.55;top:calc(50svh - 13vw);background-position:50% 40%}
+}
