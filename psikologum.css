@@ -349,7 +349,7 @@ html body main #iyi-olus-rehberi>h3:nth-of-type(3)::before{content:"";display:bl
 }
 @media(prefers-reduced-motion:no-preference){
 @supports(animation-timeline:view()){
-@keyframes chapterSlide{from{background-position:30% 44%}to{background-position:70% 55%}}
+@keyframes chapterSlide{from{transform:scale(.97) translateY(8px)}to{transform:scale(1) translateY(0)}}
 @keyframes chapterCut{0%{opacity:0;clip-path:inset(100% 0 0)}15%{opacity:1}100%{opacity:1;clip-path:inset(0 round var(--curve))}}
 @keyframes endShot{0%{clip-path:inset(36% 12% round 36px);background-position:50% 15%;filter:saturate(.6)}65%{clip-path:inset(0 round 0);filter:saturate(1.05)}100%{clip-path:inset(0);background-position:50% 68%}}
 @keyframes cardLift{from{translate:0 24px;scale:.98}to{translate:0;scale:1}}
@@ -358,7 +358,7 @@ html body main #iyi-olus-rehberi::before{animation:chapterSlide linear both;anim
 @media(min-width:961px){
 html body main #iyi-olus-rehberi::after{animation:chapterCut ease-in-out both;animation-timeline:--chapters;animation-range:cover 36% cover 64%}
 }
-html body main :is(.grid,.featured-grid,.story-list,.index,.library,.featured,.editorial-grid)>a{animation:cardLift ease-out both;animation-timeline:view();animation-range:entry 0% entry 86%}
+html body main :is(.grid,.featured-grid,.story-list,.index,.library,.featured,.editorial-grid)>a{animation:cardLift ease-out both;animation-timeline:view();animation-range:cover 0px cover 198px}
 }}
 /* A wide shot between reading sections */
 html body :is(main.article,main article,main .article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
@@ -500,7 +500,7 @@ html body main #reel .epilogue{background:var(--paper)}
 html body :is(main.article,main article,main .article) h2{color:var(--ink);letter-spacing:-.032em}
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
 @keyframes arrive{from{transform:translateY(25px);opacity:.74}to{transform:none;opacity:1}}
-html body :is(main.article,main article,main .article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+html body :is(main.article,main article,main .article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:cover 0px cover 168px}
 }}
 html body main #reel .caption,html body main #reel .caption :is(h1,p,.kicker),html body main #reel .caption .actions a:first-child,html body main #reel .caption .actions a:first-child:hover{color:var(--ink)}
 html body main #reel .film:after{background:none}
@@ -569,7 +569,7 @@ html body footer{border-top:2px solid var(--rule)}
 @keyframes focusScene{0%{clip-path:inset(20% 5% round 50px);opacity:.65;transform:translateY(22px)}35%,68%{clip-path:inset(0);opacity:1;transform:none}100%{clip-path:inset(0 0 12%);opacity:.85;transform:translateY(-12px)}}
 @keyframes lineCue{from{scale:0 1}to{scale:1 1}}
 html body main #reel .notes .routes a:before,html body main :is(.grid,.featured,.featured-grid) a img{animation:focusScene linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
-html body main:not(:has(#reel)) :is(section:not([id]),#ornek)>h2::before{content:"";display:block;background:var(--accent);height:2px;width:clamp(34px,6vw,110px);margin-bottom:16px;transform-origin:left;animation:lineCue linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+html body main:not(:has(#reel)) :is(section:not([id]),#ornek)>h2::before{content:"";display:block;background:var(--accent);height:2px;width:clamp(34px,6vw,110px);margin-bottom:16px;transform-origin:left;animation:lineCue linear both;animation-timeline:view();animation-range:cover 0px cover 196px}
 }}
 @media(max-width:900px){
 html body main #reel .notes{display:flex;flex-direction:column;gap:36px;align-items:stretch}
