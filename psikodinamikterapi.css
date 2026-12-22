@@ -359,14 +359,14 @@ html body main #psikodinamik-terapi-rehberi::after{animation:chapterCut ease-in-
 html body main :is(.grid,.featured-grid,.story-list,.index,.library,.featured,.editorial-grid)>a{animation:cardLift ease-out both;animation-timeline:view();animation-range:entry 0% entry 86%}
 }}
 /* A wide shot between reading sections */
-html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
+html body :is(main.article,main article,main .article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
 html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
 html body main article:not(:has(section))>h2:nth-of-type(3)::before{
 content:"";display:block;width:100%;height:clamp(210px,38svh,490px);background:var(--three) center/cover no-repeat;border-radius:var(--curve);margin:clamp(32px,5vw,80px) 0}
 @media(prefers-reduced-motion:no-preference){
 @supports(animation-timeline:view()){
 @keyframes fieldOfView{0%{clip-path:inset(0 100% 0 0);filter:saturate(.6);background-position:30% 10%}40%{clip-path:inset(0 round var(--curve));filter:saturate(1.09)}100%{clip-path:inset(0 round var(--curve));background-position:68% 88%}}
-html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
+html body :is(main.article,main article,main .article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
 html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
 html body main article:not(:has(section))>h2:nth-of-type(3)::before{animation:fieldOfView linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
 }}
@@ -433,8 +433,8 @@ html body main h1:not(#scene *,#reel *)::before{
 }
 html body main h1:not(#scene *,#reel *)::after{content:none}
 html body main h1:not(#scene *,#reel *){border-bottom:1px solid var(--rule)!important;padding-bottom:clamp(24px,3vw,42px)!important}
-html body main :is(article,.article) #ornek:after,html body main :is(article,.article) #ilgili-icerikler:before,
-html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
+html body :is(main.article,main article,main .article) #ornek:after,html body :is(main.article,main article,main .article) #ilgili-icerikler:before,
+html body :is(main.article,main article,main .article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
 html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
 html body main article:not(:has(section))>h2:nth-of-type(3)::before{content:none!important}
 html body:not(:has(#reel)) footer{--strip:0px}
@@ -492,10 +492,10 @@ html body main #reel .still:first-child{transform:scale(calc(1 + .23 * var(--pos
 html body main #reel .still:nth-child(n+2){transform:scale(calc(1.19 - .18 * var(--step)))}
 html body main #reel .actions a:focus-visible{outline:2px solid currentColor}
 html body main #reel .epilogue{background:var(--paper)}
-html body main :is(article,.article) h2{color:var(--ink);letter-spacing:-.032em}
+html body :is(main.article,main article,main .article) h2{color:var(--ink);letter-spacing:-.032em}
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
 @keyframes arrive{from{transform:translateY(25px);opacity:.74}to{transform:none;opacity:1}}
-html body main :is(article,.article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+html body :is(main.article,main article,main .article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
 }}
 
 html body>:is(header,aside:has(nav)){background:#1c1926;color:#f9f1e4;border-color:#51485e}
@@ -530,8 +530,8 @@ html body main #reel .film{position:absolute;inset:0;height:100%}html body main 
 }
 @media(prefers-reduced-motion:reduce),(max-height:620px){html body main #reel .track{height:auto}html body main #reel .stage{position:relative}html body main #reel .film .still{transform:none!important}}
 
-html body main :is(.article,article) #makale-bolumleri>section{border-bottom:1px solid var(--rule);padding-bottom:28px}
- html body main :is(.article,article) h2{font-weight:370;line-height:1.22}
+html body :is(main.article,main article,main .article) #makale-bolumleri>section{border-bottom:1px solid var(--rule);padding-bottom:28px}
+ html body :is(main.article,main article,main .article) h2{font-weight:370;line-height:1.22}
  html body main :is(.grid,.featured-grid,.featured,.index,.story-list,.editorial-grid)>a{border:1px solid #756981;padding:24px}
  html body main #reel .epilogue{background:#272131}
  html body main #reel .notes :is(a,h2,p){color:#faf4ec}html body main #reel .routes{color:#faf4ec}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
@@ -540,3 +540,61 @@ html body main :is(.article,article) #makale-bolumleri>section{border-bottom:1px
  @keyframes readProgress{from{scale:0 1}to{scale:1 1}}
  body:not(:has(#reel))::after{content:"";position:fixed;inset:0 0 auto;z-index:99;height:3px;pointer-events:none;background:var(--accent);transform-origin:left;animation:readProgress linear both;animation-timeline:scroll(root)}
  }}
+/* Sequences */
+html body main #ornek::after,html body main #ilgili-icerikler::before{content:none!important}
+html body main .featured:has(>.featured-grid){display:block}
+html body main :is(.featured-grid,.grid,.featured,.story-list,.editorial-grid) a img{object-fit:cover;object-position:50% 38%;height:auto;max-height:none;aspect-ratio:1.55}
+html body main :is(.featured,.grid,.story-list,.index,.featured-grid) a{overflow-wrap:anywhere}
+html body main .expert-band{grid-template-columns:1fr;gap:12px}
+html body main .expert-band h2{margin-block:0}
+html body main :is(.articlegrid,.articleBody,.paper,#makale-bolumleri) section{scroll-margin:32px}
+html body main:not(:has(#reel)) #ilgili-icerikler{padding-top:24px;border-top:1px solid var(--rule)}
+html body main #reel .epilogue{display:block;position:relative;padding:clamp(48px,7vw,138px) var(--edge)}
+html body main #reel .cutaway{display:none}
+html body main #reel .notes{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);align-items:start;gap:6vw}
+html body main #reel .prompt{position:sticky;top:24svh}
+html body main #reel .notes .routes{display:flex;flex-direction:column;align-items:stretch;gap:clamp(24px,5vw,100px)}
+html body main #reel .notes .routes a{display:flex;align-items:flex-start;justify-content:start;flex-direction:column;gap:16px;padding:0 0 16px;font-size:clamp(20px,2.1vw,36px);line-height:1.23;letter-spacing:-.03em;color:inherit;text-align:left;width:100%;text-wrap:balance}
+html body main #reel .notes .routes a:before{content:"";display:block;width:100%;aspect-ratio:1.72;background:var(--shot) 50% 38%/cover;border-radius:var(--shape);transform-origin:center}
+html body main #reel .notes .routes a:is(:hover,:focus-visible)::before{filter:brightness(.88)}
+html body main #psikodinamik-terapi-rehberi::before,html body main #psikodinamik-terapi-rehberi::after{height:clamp(280px,41vw,62svh);top:18svh;background-position:50% 40%}
+html body:has(#reel) footer{--strip:0px}
+html body:has(#reel) footer::before{content:none}
+html body footer{border-top:2px solid var(--rule)}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+@keyframes focusScene{0%{clip-path:circle(22%);opacity:.65;transform:translateY(22px)}35%,68%{clip-path:inset(0);opacity:1;transform:none}100%{clip-path:inset(0 0 12%);opacity:.85;transform:translateY(-12px)}}
+@keyframes lineCue{from{scale:0 1}to{scale:1 1}}
+html body main #reel .notes .routes a:before,html body main :is(.grid,.featured,.featured-grid) a img{animation:focusScene linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+html body main:not(:has(#reel)) :is(section:not([id]),#ornek)>h2::before{content:"";display:block;background:var(--accent);height:2px;width:clamp(34px,6vw,110px);margin-bottom:16px;transform-origin:left;animation:lineCue linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}}
+@media(max-width:900px){
+html body main #reel .notes{display:flex;flex-direction:column;gap:36px;align-items:stretch}
+html body main #reel .prompt{position:relative;top:auto}
+html body main #reel .notes .routes{width:100%}
+html body main #reel .notes .routes a:before{aspect-ratio:1.55}
+html body main #reel .stage{padding-bottom:40px}
+}
+@media(min-width:901px) and (max-height:740px){html body main #reel .prompt{position:static}}
+@media(max-width:960px){html body main #psikodinamik-terapi-rehberi::before{height:56vw;top:auto}}
+@media(prefers-reduced-motion:reduce){html body main #reel .still:not(:first-child){display:none!important}html body main #reel .stage{position:relative}html body main #reel .track{height:auto}}
+html body main a[href="/baglanma"]{--shot:url("https://images.unsplash.com/photo-1715602109442-644d0f79d655?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/bilincdisi"]{--shot:url("https://images.unsplash.com/photo-1534330207526-8e81f10ec6fc?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/cocukluk-deneyimleri"]{--shot:url("https://images.unsplash.com/photo-1761030149081-50abb59676ef?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/duygusal-farkindalik"]{--shot:url("https://images.unsplash.com/photo-1616824726805-1c991ae55757?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/ergen-psikolojisi"]{--shot:url("https://images.unsplash.com/photo-1594456313204-96b8151f1b88?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/iliskiler"]{--shot:url("https://images.unsplash.com/photo-1579208575657-c595a05383b7?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/kaynaklar"]{--shot:url("https://images.unsplash.com/photo-1776482128068-ba954badc879?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/makaleler"]{--shot:url("https://images.unsplash.com/photo-1762803841292-4bd571730968?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/psikanaliz"]{--shot:url("https://images.unsplash.com/photo-1601366533287-5ee4c763ae4e?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/psikodinamik-terapi"]{--shot:url("https://images.unsplash.com/photo-1551847677-dc82d764e1eb?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/psikodinamik-yaklasim"]{--shot:url("https://images.unsplash.com/photo-1714976694867-bc0e012fab70?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/savunma-mekanizmalari"]{--shot:url("https://images.unsplash.com/photo-1620416265040-cc777cad1883?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/terapi-sureci"]{--shot:url("https://images.unsplash.com/photo-1714976694810-85add1a29c96?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/yetiskin-psikolojisi"]{--shot:url("https://images.unsplash.com/photo-1475137979732-b349acb6b7e3?w=1350&fit=max&fm=webp&q=81")}
+html body main #reel{--shape:40% 40% 0 0}
+html body main #reel .notes .routes a:before{aspect-ratio:1.2}
+ html body main #reel .notes .routes a{border-color:#ad9da8}
+ html body main .featured-grid{display:block}
+ html body main .featured-grid>a{display:grid;grid-template-columns:40% 1fr;gap:12px 5%;align-items:center;margin-bottom:25px;padding:18px}
+ html body main .featured-grid>a img{grid-row:1/5;margin:0;aspect-ratio:1.1}html body main .featured-grid>a>*:not(img){grid-column:2;margin:0}
+ @media(max-width:680px){html body main .featured-grid>a{display:block}html body main .featured-grid>a img{aspect-ratio:1.6;margin-bottom:20px}}

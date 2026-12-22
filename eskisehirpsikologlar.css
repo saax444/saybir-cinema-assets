@@ -370,14 +370,14 @@ html body main #yerel-rehber::after{animation:chapterCut ease-in-out both;animat
 html body main :is(.grid,.featured-grid,.story-list,.index,.library,.featured,.editorial-grid)>a{animation:cardLift ease-out both;animation-timeline:view();animation-range:entry 0% entry 86%}
 }}
 /* A wide shot between reading sections */
-html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
+html body :is(main.article,main article,main .article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
 html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
 html body main article:not(:has(section))>h2:nth-of-type(3)::before{
 content:"";display:block;width:100%;height:clamp(210px,38svh,490px);background:var(--three) center/cover no-repeat;border-radius:var(--curve);margin:clamp(32px,5vw,80px) 0}
 @media(prefers-reduced-motion:no-preference){
 @supports(animation-timeline:view()){
 @keyframes fieldOfView{0%{clip-path:inset(0 100% 0 0);filter:saturate(.6);background-position:30% 10%}40%{clip-path:inset(0 round var(--curve));filter:saturate(1.09)}100%{clip-path:inset(0 round var(--curve));background-position:68% 88%}}
-html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
+html body :is(main.article,main article,main .article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
 html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
 html body main article:not(:has(section))>h2:nth-of-type(3)::before{animation:fieldOfView linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
 }}
@@ -452,8 +452,8 @@ html body main h1:not(#scene *,#reel *)::before{
 }
 html body main h1:not(#scene *,#reel *)::after{content:none}
 html body main h1:not(#scene *,#reel *){border-bottom:1px solid var(--rule)!important;padding-bottom:clamp(24px,3vw,42px)!important}
-html body main :is(article,.article) #ornek:after,html body main :is(article,.article) #ilgili-icerikler:before,
-html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
+html body :is(main.article,main article,main .article) #ornek:after,html body :is(main.article,main article,main .article) #ilgili-icerikler:before,
+html body :is(main.article,main article,main .article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
 html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
 html body main article:not(:has(section))>h2:nth-of-type(3)::before{content:none!important}
 html body:not(:has(#reel)) footer{--strip:0px}
@@ -522,10 +522,10 @@ html body main #reel .still:first-child{transform:scale(calc(1 + .23 * var(--pos
 html body main #reel .still:nth-child(n+2){transform:scale(calc(1.19 - .18 * var(--step)))}
 html body main #reel .actions a:focus-visible{outline:2px solid currentColor}
 html body main #reel .epilogue{background:var(--paper)}
-html body main :is(article,.article) h2{color:var(--ink);letter-spacing:-.032em}
+html body :is(main.article,main article,main .article) h2{color:var(--ink);letter-spacing:-.032em}
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
 @keyframes arrive{from{transform:translateY(25px);opacity:.74}to{transform:none;opacity:1}}
-html body main :is(article,.article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+html body :is(main.article,main article,main .article) :is(h2,h3,blockquote){animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
 }}
 html body main #reel .caption,html body main #reel .caption :is(h1,p,.kicker),html body main #reel .caption .actions a:first-child,html body main #reel .caption .actions a:first-child:hover{color:var(--ink)}
 html body main #reel .film:after{background:none}
@@ -557,11 +557,75 @@ html body main #reel .film{width:83%}html body main h1:not(#scene *,#reel *){fle
 }
 @media(prefers-reduced-motion:reduce),(max-height:620px){html body main #reel .track{height:auto}html body main #reel .stage{position:relative}html body main #reel .film .still{transform:none!important}}
 
-html body main :is(.article,article) .trail{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-block:1px solid var(--rule)}
+html body :is(main.article,main article,main .article) .trail{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-block:1px solid var(--rule)}
  html body main :is(.grid,.featured-grid,.featured,.index,.story-list,.editorial-grid)>a{padding:18px;border:1px solid var(--rule);background:#fffdf6}
- html body main :is(.article,article) h2{border-left:3px solid var(--accent);padding-left:17px}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ html body :is(main.article,main article,main .article) h2{border-left:3px solid var(--accent);padding-left:17px}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
  @keyframes chapterPhoto{0%{clip-path:inset(18% 0 0 round 48% 48% 0 0);filter:saturate(.6);background-position:50% 25%}38%,60%{clip-path:inset(0);filter:saturate(1);background-position:50% 43%}100%{clip-path:inset(6% 3%);background-position:50% 65%}}
  html body main #reel .cutaway,html body main h1:not(#scene *,#reel *)::before{animation:chapterPhoto linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
  @keyframes readProgress{from{scale:0 1}to{scale:1 1}}
  body:not(:has(#reel))::after{content:"";position:fixed;inset:0 0 auto;z-index:99;height:3px;pointer-events:none;background:var(--accent);transform-origin:left;animation:readProgress linear both;animation-timeline:scroll(root)}
  }}
+/* Sequences */
+html body main #ornek::after,html body main #ilgili-icerikler::before{content:none!important}
+html body main .featured:has(>.featured-grid){display:block}
+html body main :is(.featured-grid,.grid,.featured,.story-list,.editorial-grid) a img{object-fit:cover;object-position:50% 38%;height:auto;max-height:none;aspect-ratio:1.55}
+html body main :is(.featured,.grid,.story-list,.index,.featured-grid) a{overflow-wrap:anywhere}
+html body main .expert-band{grid-template-columns:1fr;gap:12px}
+html body main .expert-band h2{margin-block:0}
+html body main :is(.articlegrid,.articleBody,.paper,#makale-bolumleri) section{scroll-margin:32px}
+html body main:not(:has(#reel)) #ilgili-icerikler{padding-top:24px;border-top:1px solid var(--rule)}
+html body main #reel .epilogue{display:block;position:relative;padding:clamp(48px,7vw,138px) var(--edge)}
+html body main #reel .cutaway{display:none}
+html body main #reel .notes{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);align-items:start;gap:6vw}
+html body main #reel .prompt{position:sticky;top:24svh}
+html body main #reel .notes .routes{display:flex;flex-direction:column;align-items:stretch;gap:clamp(24px,5vw,100px)}
+html body main #reel .notes .routes a{display:flex;align-items:flex-start;justify-content:start;flex-direction:column;gap:16px;padding:0 0 16px;font-size:clamp(20px,2.1vw,36px);line-height:1.23;letter-spacing:-.03em;color:inherit;text-align:left;width:100%;text-wrap:balance}
+html body main #reel .notes .routes a:before{content:"";display:block;width:100%;aspect-ratio:1.72;background:var(--shot) 50% 38%/cover;border-radius:var(--shape);transform-origin:center}
+html body main #reel .notes .routes a:is(:hover,:focus-visible)::before{filter:brightness(.88)}
+html body main #yerel-rehber::before,html body main #yerel-rehber::after{height:clamp(280px,41vw,62svh);top:18svh;background-position:50% 40%}
+html body:has(#reel) footer{--strip:0px}
+html body:has(#reel) footer::before{content:none}
+html body footer{border-top:2px solid var(--rule)}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+@keyframes focusScene{0%{clip-path:inset(26% 0 0 round 100px);opacity:.65;transform:translateY(22px)}35%,68%{clip-path:inset(0);opacity:1;transform:none}100%{clip-path:inset(0 0 12%);opacity:.85;transform:translateY(-12px)}}
+@keyframes lineCue{from{scale:0 1}to{scale:1 1}}
+html body main #reel .notes .routes a:before,html body main :is(.grid,.featured,.featured-grid) a img{animation:focusScene linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+html body main:not(:has(#reel)) :is(section:not([id]),#ornek)>h2::before{content:"";display:block;background:var(--accent);height:2px;width:clamp(34px,6vw,110px);margin-bottom:16px;transform-origin:left;animation:lineCue linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}}
+@media(max-width:900px){
+html body main #reel .notes{display:flex;flex-direction:column;gap:36px;align-items:stretch}
+html body main #reel .prompt{position:relative;top:auto}
+html body main #reel .notes .routes{width:100%}
+html body main #reel .notes .routes a:before{aspect-ratio:1.55}
+html body main #reel .stage{padding-bottom:40px}
+}
+@media(min-width:901px) and (max-height:740px){html body main #reel .prompt{position:static}}
+@media(max-width:960px){html body main #yerel-rehber::before{height:56vw;top:auto}}
+@media(prefers-reduced-motion:reduce){html body main #reel .still:not(:first-child){display:none!important}html body main #reel .stage{position:relative}html body main #reel .track{height:auto}}
+html body main a[href="/cift-ve-aile"]{--shot:url("https://images.unsplash.com/photo-1588979355313-6711a095465f?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/cocuk-psikolojisi"]{--shot:url("https://images.unsplash.com/photo-1565843248736-8c41e6db117b?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/ergen-psikolojisi"]{--shot:url("https://images.unsplash.com/photo-1569617084133-26942bb441f2?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/eskisehir-psikolog"]{--shot:url("https://images.unsplash.com/photo-1649511134921-67afc567280c?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/eskisehirde-aile-olmak"]{--shot:url("https://images.unsplash.com/photo-1791394893039-6526f72f3897?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/gorusme-sureci"]{--shot:url("https://images.unsplash.com/photo-1714976694609-6cf681844f18?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/ilk-gorusme"]{--shot:url("https://images.unsplash.com/photo-1637245048732-adf1a547835e?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/is-hayati-ve-sehir"]{--shot:url("https://images.unsplash.com/photo-1535957998253-26ae1ef29506?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/kaygi"]{--shot:url("https://images.unsplash.com/photo-1638274749450-30c893afe3d1?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/kaynaklar"]{--shot:url("https://images.unsplash.com/photo-1593430980369-68efc5a5eb34?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/klinik-psikolog"]{--shot:url("https://images.unsplash.com/photo-1586752002496-cd05ccef47f3?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/kusaklar-arasinda-eskisehir"]{--shot:url("https://images.unsplash.com/photo-1761839258605-d1b118266ccc?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/odunpazari-psikoloji"]{--shot:url("https://images.unsplash.com/photo-1730492291403-b4779c81b586?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/ogrenci-sehrinde-yasamak"]{--shot:url("https://images.unsplash.com/photo-1503676382389-4809596d5290?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/online-psikolog"]{--shot:url("https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/porsukun-iki-yakasi"]{--shot:url("https://images.unsplash.com/photo-1668616655746-81d1688c0ccd?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/psikolog-secimi"]{--shot:url("https://images.unsplash.com/photo-1573497491208-6b1acb260507?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/psikoloji-rehberi"]{--shot:url("https://images.unsplash.com/photo-1526243741027-444d633d7365?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/psikolojik-danismanlik"]{--shot:url("https://images.unsplash.com/photo-1714976694525-71eb29a7c500?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/sehrin-icinde-yalnizlik"]{--shot:url("https://images.unsplash.com/photo-1771502525848-8969c6dc2bde?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/stres"]{--shot:url("https://images.unsplash.com/photo-1758520144705-b39e11ff32e3?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/yeni-bir-sehre-alisirken"]{--shot:url("https://images.unsplash.com/photo-1501962973019-d980bc576111?w=1350&fit=max&fm=webp&q=81")}
+html body main a[href="/yetiskin-psikolojisi"]{--shot:url("https://images.unsplash.com/photo-1473830394358-91588751b241?w=1350&fit=max&fm=webp&q=81")}
+html body main #reel{--shape:120px 120px 0 0}
+html body main #reel .epilogue{direction:ltr}
+ html body main #reel .notes .routes a:before{aspect-ratio:1.35}
+ @media(min-width:960px){html body main.article>section:not([id]){display:grid;grid-template-columns:30% 1fr;column-gap:5%;border-top:1px solid var(--rule);padding:30px 0}html body main.article>section:not([id])>*{grid-column:2}html body main.article>section:not([id])>h2{grid-column:1;grid-row:1/5;margin-top:12px;font-size:23px}}
