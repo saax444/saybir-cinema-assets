@@ -444,7 +444,7 @@ html body:has(#reel) footer{--strip:clamp(175px,23vw,380px)}
  @keyframes readingStill{from{clip-path:inset(0 round var(--corner,4px));background-position:50% var(--focus,42%)}to{clip-path:inset(5% 2% round var(--corner,4px));background-position:50% 62%}}
  @keyframes readingRule{from{border-bottom-color:var(--rule)}to{border-bottom-color:var(--accent)}}
  html body main h1:not(#scene *,#reel *)::before{animation:readingStill linear both;animation-timeline:--reading-cover;animation-range:exit 0% exit 100%}
- html body main h1:not(#scene *,#reel *){animation:readingRule linear both!important;animation-timeline:--reading-cover!important;animation-range:exit 0% exit 100%!important}
+ html body main h1:not(#scene *,#reel *){animation:readingRule linear both!important;animation-timeline:--reading-cover!important;animation-range:exit -160px exit 100%!important}
 }}
 @media(max-width:800px){
  html body #reel .film{background:#090f15}
@@ -618,3 +618,4 @@ html body .directChat{position:static;display:flex;width:fit-content;height:auto
 html body footer{padding-bottom:32px}
 }
 html:has(link[rel="canonical"][href$="/duygusal-yakinlik"]) body main h1:not(#scene *,#reel *)::before{aspect-ratio:1.25;width:min(100%,580px);border-radius:100px;background-position:50% 58%!important}
+@media(prefers-reduced-motion:no-preference){html body main #reel .still:nth-child(2){will-change:opacity,transform}}

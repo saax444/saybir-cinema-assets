@@ -461,7 +461,7 @@ html body:has(#reel) footer{--strip:clamp(175px,23vw,380px)}
  @keyframes readingStill{from{clip-path:inset(0 round var(--corner,4px));background-position:50% var(--focus,42%)}to{clip-path:inset(5% 2% round var(--corner,4px));background-position:50% 62%}}
  @keyframes readingRule{from{border-bottom-color:var(--rule)}to{border-bottom-color:var(--accent)}}
  html body main h1:not(#scene *,#reel *)::before{animation:readingStill linear both;animation-timeline:--reading-cover;animation-range:exit 0% exit 100%}
- html body main h1:not(#scene *,#reel *){animation:readingRule linear both!important;animation-timeline:--reading-cover!important;animation-range:exit 0% exit 100%!important}
+ html body main h1:not(#scene *,#reel *){animation:readingRule linear both!important;animation-timeline:--reading-cover!important;animation-range:exit -160px exit 100%!important}
 }}
 @media(max-width:800px){
  html body #reel .film{background:#090f15}
@@ -672,3 +672,4 @@ html:has(link[rel="canonical"][href$="/gelisim-psikolojisi"]) body main h1:not(#
 html:has(link[rel="canonical"][href$="/kaygi"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 24%!important}
 html:has(link[rel="canonical"][href$="/yetiskinlik"]) body main h1:not(#scene *,#reel *)::before{background-position:50% 65%!important}
 html body main #yasam-boyu-psikoloji::before{background-image:url("https://images.unsplash.com/photo-1560707854-fb9a10eeaace?w=1350&fit=max&fm=webp&q=81")}
+@media(prefers-reduced-motion:no-preference){html body main #reel .still:nth-child(2){will-change:opacity,transform}}
