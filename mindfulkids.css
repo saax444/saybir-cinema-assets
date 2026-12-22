@@ -569,3 +569,4 @@ html body main #reel .notes .routes a{align-items:center;border:0;text-align:cen
  html body main #reel .prompt{text-align:center}
  html body main.article .paper{margin-block:26px}html body main.article .paper h2{margin-top:18px}
  html body main.article section>h2::before{border-radius:50%;height:13px;width:13px}
+html body main #reel .notes .routes{align-items:center;text-align:center;gap:12px;line-height:1;font-size:26px;color:var(--ink)}
