@@ -418,3 +418,62 @@ html body .article .trail a,html body article .trail a{font-size:15px;line-heigh
 html body footer .brand{line-height:1.3}
 html body #reel .kicker{letter-spacing:.085em;font-size:12px}
 html body #reel .caption p{font-weight:435}
+/* Reading spread */
+html body main h1:not(#scene *,#reel *){
+ color:var(--ink)!important;background:none!important;align-items:center;min-height:0;
+ display:flex!important;flex-direction:row-reverse;justify-content:space-between;gap:5%;
+ padding:0!important;margin:clamp(20px,3vw,44px) 0 clamp(28px,4vw,60px)!important;
+ font-size:clamp(30px,3.2vw,58px)!important;line-height:1.13!important;letter-spacing:-.037em!important;
+ overflow:visible; border-radius:0; font-weight:480!important
+}
+html body main h1:not(#scene *,#reel *)::before{
+ position:relative;inset:auto;flex:none;width:49%;height:auto;aspect-ratio:1.46;
+ background:var(--photo) 50% var(--focus,42%)/cover no-repeat;z-index:0;
+ border-radius:var(--corner,4px);animation:none;transform:none
+}
+html body main h1:not(#scene *,#reel *)::after{content:none}
+html body main h1:not(#scene *,#reel *){border-bottom:1px solid var(--rule)!important;padding-bottom:clamp(24px,3vw,42px)!important}
+html body main :is(article,.article) #ornek:after,html body main :is(article,.article) #ilgili-icerikler:before,
+html body main :is(article,.article):not(:has(#ornek)) :is(#makale-bolumleri,article,.articleBody,.paper)>section:nth-of-type(2):not([id])::after,
+html body main:is(.article):not(:has(#ornek))>section:nth-of-type(2):not([id])::after,
+html body main article:not(:has(section))>h2:nth-of-type(3)::before{content:none!important}
+html body:not(:has(#reel)) footer{--strip:0px}
+html body:not(:has(#reel)) footer::before{content:none}
+html body:has(#reel) footer{--strip:clamp(175px,23vw,380px)}
+@media(max-width:1049px){
+ html body main h1:not(#scene *,#reel *){flex-direction:column;align-items:flex-start;gap:22px;font-size:clamp(26px,6.6vw,40px)!important}
+ html body main h1:not(#scene *,#reel *)::before{width:100%;aspect-ratio:1.65}
+}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ @keyframes readingStill{from{clip-path:inset(0 round var(--corner,4px));background-position:50% var(--focus,42%)}to{clip-path:inset(5% 2% round var(--corner,4px));background-position:50% 62%}}
+ @keyframes readingRule{from{border-bottom-color:var(--rule)}to{border-bottom-color:var(--accent)}}
+ html body main h1:not(#scene *,#reel *)::before{animation:readingStill linear both;animation-timeline:--reading-cover;animation-range:exit 0% exit 100%}
+ html body main h1:not(#scene *,#reel *){animation:readingRule linear both!important;animation-timeline:--reading-cover!important;animation-range:exit 0% exit 100%!important}
+}}
+@media(max-width:800px){
+ html body #reel .film{background:#090f15}
+ html body #reel .film .still{bottom:42%;background-position:50% 38%;background-size:cover}
+ html body #reel .film:after{background:linear-gradient(0deg,#090f15 42%,#090f15ed 48%,#090f157d 60%,transparent 78%)}
+ html body #reel .caption{padding-right:0}
+}
+html body:not(:has(#reel)) main img[alt=""][src^="/images/"]:not(a *,header *,nav *){max-height:420px;object-fit:contain}
+html body main{--corner:0px}
+html:has(link[rel="canonical"][href$="/baglanma"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1715602109442-644d0f79d655?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/bilincdisi"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1534330207526-8e81f10ec6fc?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/cocukluk-deneyimleri"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1761030149081-50abb59676ef?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/duygusal-farkindalik"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1616824726805-1c991ae55757?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/ergen-psikolojisi"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1594456313204-96b8151f1b88?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/hakkimizda"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/hakkimizda"]) body main h1:not(#scene *,#reel *){justify-content:flex-end;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
+html:has(link[rel="canonical"][href$="/iletisim"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/iletisim"]) body main h1:not(#scene *,#reel *){justify-content:flex-end;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
+html:has(link[rel="canonical"][href$="/iliskiler"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1579208575657-c595a05383b7?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body main h1:not(#scene *,#reel *)::before{content:none!important}html:has(link[rel="canonical"][href$="/ilker-kucuk"]) body main h1:not(#scene *,#reel *){justify-content:flex-end;min-height:0;width:100%!important;left:auto;transform:none;font-size:clamp(30px,3.55vw,56px)!important}
+html:has(link[rel="canonical"][href$="/kaynaklar"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1776482128068-ba954badc879?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/makaleler"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1762803841292-4bd571730968?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/psikanaliz"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1601366533287-5ee4c763ae4e?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/psikodinamik-terapi"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1551847677-dc82d764e1eb?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/psikodinamik-yaklasim"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1714976694867-bc0e012fab70?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/savunma-mekanizmalari"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1620416265040-cc777cad1883?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/terapi-sureci"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1714976694810-85add1a29c96?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html:has(link[rel="canonical"][href$="/yetiskin-psikolojisi"]) body main h1:not(#scene *,#reel *){--photo:url("https://images.unsplash.com/photo-1475137979732-b349acb6b7e3?w=1350&fit=max&fm=webp&q=81");--focus:35%}
+html body main #reel .film .still:nth-child(2){background-image:url("https://images.unsplash.com/photo-1551847677-dc82d764e1eb?w=1350&fit=max&fm=webp&q=81")!important}
+html body main #reel .film .still:nth-child(3){background-image:url("https://images.unsplash.com/photo-1714976694867-bc0e012fab70?w=1350&fit=max&fm=webp&q=81")!important}
