@@ -32,6 +32,32 @@ html body main h1:not(#scene *,#reel *){view-timeline-name:--reading-cover}
 html body main h1:not(#scene *,#reel *)::before,html body main h1:not(#scene *,#reel *)::after{border-radius:0;box-shadow:none;margin:0;animation-timeline:--reading-cover;animation-range:exit 0% exit 70%}
 body :is(.article,.article-head,article) :focus-visible{outline:3px solid currentColor;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){html body :is(.article,article,.article-head) *{animation:none!important;transition:none!important}}
+/* Reading scenes */
+html body main h1:not(#scene *,#reel *){--shade:linear-gradient(0deg,#020712f5,#060c18cf 28%,#03081198 48%,#01061420 83%),linear-gradient(110deg,#08101b42,transparent 65%)}
+html body main h1:not(#scene *,#reel *)::before,html body main h1:not(#scene *,#reel *)::after{background-size:cover,cover,cover;background-position:center,center,50% 38%;background-repeat:no-repeat}
+html body main h1:not(#scene *,#reel *)::before{background-image:var(--shade),var(--one)}
+html body main h1:not(#scene *,#reel *)::after{background-image:var(--shade),var(--two)}
+@media(max-width:680px){
+html body main h1:not(#scene *,#reel *){--shade:linear-gradient(0deg,#030713fc,#050915db 32%,#060912aa 55%,#04081012 89%),linear-gradient(90deg,#08091626,transparent)}
+}
+@media(prefers-reduced-motion:no-preference){
+@supports(animation-timeline:view()){
+@keyframes exposureA{from{transform:scale(1.015);filter:saturate(1.08)}to{transform:scale(1.19) translateX(-3%);filter:saturate(.75)}}
+@keyframes exposureB{0%{opacity:0;transform:scale(1.2) translateX(4%);clip-path:inset(0 40% 0 0)}72%{opacity:1;clip-path:inset(0)}100%{opacity:1;transform:scale(1.02);clip-path:inset(0)}}
+@keyframes landscapePan{0%{clip-path:inset(0 40% 0 0);background-position:50% 28%;filter:saturate(.7)}40%{clip-path:inset(0);filter:saturate(1.1)}100%{clip-path:inset(0);background-position:50% 72%;filter:saturate(1)}}
+@keyframes readLine{from{translate:0 12px}to{translate:0 0}}
+html body main h1:not(#scene *,#reel *)::before{animation-name:exposureA;animation-range:exit 0% exit 90%}
+html body main h1:not(#scene *,#reel *)::after{animation-name:exposureB;animation-range:exit 0% exit 78%;animation-timing-function:cubic-bezier(.3,.1,.32,1)}
+body :is(.article,article) #ornek:after,body :is(.article,article) #ilgili-icerikler:before,html body #reel .cutaway{animation:landscapePan linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+body :is(.article,article) section h2{animation:readLine ease-out both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}
+html body #reel .film .still:first-child{transform:scale(calc(1.015 + .2 * var(--pos))) translateX(calc(-3% * var(--pos)));filter:saturate(1.08)}
+html body #reel .film .still:nth-child(2){transform:scale(calc(1.19 - .18 * var(--pos))) translateX(calc(3% - 3% * var(--mid)));filter:saturate(1.06)}
+html body #reel .film .still:nth-child(3){transform:scale(calc(1.18 - .17 * var(--end)));filter:saturate(1.1)}
+html body #reel .meter div{box-shadow:0 0 16px var(--light)}
+}
+html body #reel .film:after{background:linear-gradient(90deg,#050912ee,#070912bb 42%,transparent 84%),linear-gradient(0deg,#0609109c,transparent 55%)}
+@media(max-width:800px){html body #reel .film:after{background:linear-gradient(0deg,#040810fc,#050911df 40%,#03081288 60%,transparent 94%)}}
 
 html:has(link[rel="canonical"][href$="/aile-danismanligi"]) body :is(.article,.article-head,article){--one:url(/images/family.webp);--two:url(/images/hero.webp);--three:url(/images/teen.webp);}
 html:has(link[rel="canonical"][href$="/cocuk-psikolojisi"]) body :is(.article,.article-head,article){--one:url(/images/child.webp);--two:url(/images/hero.webp);--three:url(/images/family.webp);}
